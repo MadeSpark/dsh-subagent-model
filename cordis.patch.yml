@@ -1,0 +1,6 @@
+# dsh-subagent-model: DSH bundle patch.
+# Inserts this package as one Loader entry so its browser half (lib/client.js) is
+# served and its host half can register the `agentModel` session projection.
+- insert:
+    - id: dsh-subagent-model
+      name: dsh-subagent-model
